@@ -1,0 +1,42 @@
+@font-face {
+  font-family: "PlayfairDisplay";
+  src: url("/static/font/PlayfairDisplay-VariableFont_wght.ttf");
+  font-weight: 125 950;
+  font-stretch: 75% 125%;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "PlayfairDisplay";
+  src: url("/static/font/PlayfairDisplay-Italic-VariableFont_wght.ttf");
+  font-weight: 125 950;
+  font-stretch: 75% 125%;
+  font-style: italic;
+}
+
+::-moz-placeholder{
+  color:#808080;
+  opacity:1
+}
+
+:-ms-input-placeholder{
+  color:#808080
+}
+
+::-webkit-input-placeholder{
+  color:#808080
+}
+
+body {
+  background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 50%, #16213e 100%);
+  font-family: PlayfairDisplay;
+  box-sizing: border-box;
+  min-height: 100vh;
+}
+
+.paper-card {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  border-radius: 12px;
+  box-shadow: 0 8px 32px 0 rgba(99, 102, 241, 0.15), 0 4px 16px 0 rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(99, 102, 241, 0.2);
+}
